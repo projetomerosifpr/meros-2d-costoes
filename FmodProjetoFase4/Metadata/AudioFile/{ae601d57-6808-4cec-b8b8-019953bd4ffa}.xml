@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{ae601d57-6808-4cec-b8b8-019953bd4ffa}">
+		<property name="assetPath">
+			<value>splishsplash.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.7100208333333333</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{2464a32e-1a6e-4ce3-8266-2f22e3c509dc}</destination>
+		</relationship>
+	</object>
+</objects>

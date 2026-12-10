@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4778028744403785308
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1862609906448767226, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: noStop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1862609906448767226, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: resetVelocity
+      value: -7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -37.357834
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 34.56869
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2788633440959166730, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4364705169758262398, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: m_Name
+      value: RedeReproduction Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 7904837570762514395, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: net_event
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 9116911693100454174, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: front
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9116911693100454174, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: downFish
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9116911693100454174, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: randomDistanceMax
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9116911693100454174, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      propertyPath: randomDistanceMin
+      value: -5
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4364705169758262398, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 883209298182222748}
+  m_SourcePrefab: {fileID: 100100000, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+--- !u!1 &9141317588541473314 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4364705169758262398, guid: 2a9ad5041cc371f448924be6458b9993, type: 3}
+  m_PrefabInstance: {fileID: 4778028744403785308}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &883209298182222748
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9141317588541473314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a04031f9f411e9346991443f93a01b56, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishNetReproduction
